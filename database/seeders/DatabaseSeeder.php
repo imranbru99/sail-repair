@@ -238,5 +238,7 @@ Staff: loft-facing records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
